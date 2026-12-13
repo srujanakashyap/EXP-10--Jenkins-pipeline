@@ -16,7 +16,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-               bat '"C:\\Users\\vvce\\AppData\\Local\\Python\\bin\\python.exe" -m py_compile app.py'
+               bat '"C:\\Users\\Sridhar\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" -m py_compile app.py'
             }
         }
 
