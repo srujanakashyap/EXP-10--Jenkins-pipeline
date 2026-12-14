@@ -6,7 +6,7 @@ pipeline {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
         DOCKER = '"C:/Program Files/Docker/Docker/resources/bin/docker.exe"'
-        PYTHON = '"C:/Users/student/AppData/Local/Microsoft/WindowsApps/python.exe"'
+        PYTHON = '"C:/Users/student/AppData/Local/Python/bin/python.exe"'
     }
 
     stages {
