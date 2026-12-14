@@ -3,6 +3,7 @@ pipeline {
     agent any
 
     environment {
+        DOCKER_CONFIG = 'C:\\JenkinsDockerConfig'
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
         DOCKER = '"C:/Users/student/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe"'
